@@ -97,4 +97,4 @@ Applying forecasting techniques for short-term prediction
 
 📌 Conclusion
 
-This project demonstrates how raw transactional data can be transformed into meaningful insights and predictive analysis using Power BI. It highlights the importance of visualization and forecasting in business performance 
+This project demonstrates how raw transactional data can be transformed into meaningful insights and predictive analysis using Power BI. It highlights the importance of visualization and forecasting in business performance tracking.
