@@ -23,7 +23,7 @@ Generate a 15-day sales forecast using historical trends
 
 📦 Total Quantity Sold: 22K+
 
-
+📈 Total Profit: 175K+
 
 Consumer segment contributes the highest revenue
 
